@@ -1,5 +1,8 @@
+
 # POC to up the frappe-helpdesk API with help of Docker 
+
 This POC demonstrates how to deploy the Frappe-Helpdesk application using Docker containers, ensuring environment isolation and easy scalability.
+
 ---
 
 ## Author Information
@@ -112,12 +115,13 @@ Application Login: Use default credentials (User: Administrator / Pass: admin) t
 | Name           | Email address                                                         |
 | -------------- | --------------------------------------------------------------------- |
 | Nitin Sharma | [nitin.sharma.snaatak@mygurukulam.co](mailto:nitin.sharma.snaatak@mygurukulam.co) |
+| Nitin Sharma | [nitinsharma20797@gmail.com](mailto:nitinsharma20797@gmail.com) |
 
 ---
 
 ## 6. References 
 
 - [Frappe Helpdesk Github Repo ](https://github.com/frappe/helpdesk/tree/develop)
-- [For Remove or purge software](https://phoenixnap.com/kb/uninstall-packages-programs-ubuntu)
+
 
 ---
